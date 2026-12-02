@@ -1,0 +1,353 @@
+
+/* ==============================
+   CRAVEGO - MOBILE STYLESHEET
+============================== */
+
+@media (max-width: 900px) {
+
+    /* NAVBAR */
+
+    #navbar {
+        height: 72px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: transparent;
+        color: white;
+        font-size: 23px;
+        cursor: pointer;
+        margin-left: auto;
+        margin-right: 20px;
+    }
+
+    #navbar ul {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #171717;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 5% 20px;
+    }
+
+    #navbar ul.show {
+        display: flex;
+    }
+
+    #navbar ul li a {
+        display: block;
+        padding: 13px 8px;
+        border-bottom: 1px solid #303030;
+    }
+
+    .nav-order {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+
+    /* HERO */
+
+    #home {
+        min-height: auto;
+        padding: 65px 6% 75px;
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 8vw, 52px);
+        letter-spacing: -1px;
+    }
+
+    .hero-content > p {
+        margin: 20px auto 0;
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .hero-stats h3 {
+        font-size: 20px;
+    }
+
+    .hero-stats p {
+        font-size: 9px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 580px;
+    }
+
+    .floating-card {
+        left: 0;
+        bottom: 0;
+        padding: 11px 14px;
+    }
+
+
+    /* GENERAL */
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+
+    /* SERVICES */
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 28px 18px;
+    }
+
+
+    /* MENU */
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .food-image {
+        height: 190px;
+    }
+
+    .food-info {
+        padding: 16px;
+    }
+
+
+    /* ABOUT */
+
+    .about-section {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 330px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    /* SMALL MOBILE NAV */
+
+    #navbar {
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .menu-toggle {
+        margin-right: 12px;
+        font-size: 20px;
+    }
+
+    .nav-order {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    /* HERO */
+
+    #home {
+        padding: 55px 5% 65px;
+    }
+
+    .hero-content h1 {
+        font-size: 37px;
+    }
+
+    .hero-content > p {
+        font-size: 12px;
+    }
+
+    .hero-stats {
+        gap: 15px;
+    }
+
+    .hero-stats h3 {
+        font-size: 17px;
+    }
+
+    .hero-stats p {
+        font-size: 8px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 12px 16px;
+        font-size: 11px;
+    }
+
+    .floating-card {
+        padding: 9px 11px;
+        left: -2%;
+    }
+
+    .floating-card > i {
+        font-size: 20px;
+    }
+
+    .floating-card h4 {
+        font-size: 10px;
+    }
+
+    .floating-card p {
+        font-size: 8px;
+    }
+
+
+    /* SECTIONS */
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+
+    /* SERVICES */
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 30px 22px;
+    }
+
+
+    /* MENU */
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .food-image {
+        height: 230px;
+    }
+
+    .food-title h3 {
+        font-size: 16px;
+    }
+
+
+    /* ABOUT */
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+    .about-content > p {
+        font-size: 12px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-info h3 {
+        font-size: 24px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 14px;
+        font-size: 12px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 35px 5% 18px;
+    }
+
+    .footer-links {
+        gap: 17px;
+        flex-wrap: wrap;
+    }
+
+    .footer-links a {
+        font-size: 10px;
+    }
+
+}
+.logo img {
+    width: 145px;
+    height: 55px;
+}
