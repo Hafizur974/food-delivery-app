@@ -73,4 +73,3 @@ CRAVEGO/
 
 [Visit CRAVEGO Website] http://localhost:5173/
 
-© 2026 CRAVEGO. All Rights Reserved.
