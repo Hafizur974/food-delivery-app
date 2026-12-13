@@ -69,7 +69,6 @@ CRAVEGO/
 **Project Status:** Under Development
 
 ---
-## 🌐 Live Preview
+## Author
 
-[Visit CRAVEGO Website] http://localhost:5173/
-
+[@Hafizur974](https://github.com/Hafizur974)
